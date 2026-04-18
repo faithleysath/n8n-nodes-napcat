@@ -1,0 +1,75 @@
+# n8n-nodes-napcat llms.txt
+
+Repository: n8n-nodes-napcat
+Generated: 2026-04-18
+Scope: Official n8n community node development documentation and official GitHub resources.
+Note: This file is a community node development resource index. It is not a Napcat API specification.
+
+## Creating Nodes / Overview & Plan
+
+- Creating Nodes Overview | https://docs.n8n.io/integrations/creating-nodes/overview/ | Top-level entry point for all official node creation guidance.
+- Creating Nodes Plan | https://docs.n8n.io/integrations/creating-nodes/plan/ | Planning guide for scoping a node before implementation.
+- Choose Your Node Building Approach | https://docs.n8n.io/integrations/creating-nodes/plan/choose-node-method/ | Official guidance for deciding between declarative and programmatic node styles.
+- Node Types | https://docs.n8n.io/integrations/creating-nodes/plan/node-types/ | Overview of the node categories and when to use each one.
+- Node UI Design | https://docs.n8n.io/integrations/creating-nodes/plan/node-ui-design/ | Official guidance for shaping the editor experience and parameter layout.
+
+## Creating Nodes / Build
+
+- Build Nodes | https://docs.n8n.io/integrations/creating-nodes/build/ | Main build section for implementing custom n8n nodes.
+- Declarative Style Node | https://docs.n8n.io/integrations/creating-nodes/build/declarative-style-node/ | Guide for low-code HTTP API style node development.
+- n8n Node CLI | https://docs.n8n.io/integrations/creating-nodes/build/n8n-node/ | Official CLI docs for scaffolding, building, linting, and releasing community nodes.
+- Node Development Environment | https://docs.n8n.io/integrations/creating-nodes/build/node-development-environment/ | Setup instructions for local node development and testing.
+- Programmatic Style Node | https://docs.n8n.io/integrations/creating-nodes/build/programmatic-style-node/ | Guide for TypeScript-first nodes with custom execute logic.
+
+## Creating Nodes / Reference
+
+- Build Reference | https://docs.n8n.io/integrations/creating-nodes/build/reference/ | Reference index for node implementation details and conventions.
+- Code Standards | https://docs.n8n.io/integrations/creating-nodes/build/reference/code-standards/ | Official coding standards for n8n nodes and credentials.
+- Credentials Files | https://docs.n8n.io/integrations/creating-nodes/build/reference/credentials-files/ | Reference for defining custom authentication credentials.
+- Error Handling | https://docs.n8n.io/integrations/creating-nodes/build/reference/error-handling/ | Guidance for surfacing and handling errors in nodes.
+- HTTP Helpers | https://docs.n8n.io/integrations/creating-nodes/build/reference/http-helpers/ | Reference for request helper utilities used in programmatic nodes.
+- Node Codex Files | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-codex-files/ | Reference for codex metadata used by node documentation and discovery.
+- Node File Structure | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-file-structure/ | Canonical file and folder layout for community node packages.
+- Node Versioning | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-versioning/ | Rules for evolving nodes without breaking existing workflows.
+- Paired Items | https://docs.n8n.io/integrations/creating-nodes/build/reference/paired-items/ | Reference for preserving item lineage across node execution.
+- UI Elements | https://docs.n8n.io/integrations/creating-nodes/build/reference/ui-elements/ | Reference for parameter UI components available in node descriptions.
+- UX Guidelines | https://docs.n8n.io/integrations/creating-nodes/build/reference/ux-guidelines/ | Product and editor UX guidance for node authors.
+- Verification Guidelines | https://docs.n8n.io/integrations/creating-nodes/build/reference/verification-guidelines/ | Requirements for verified community node submissions.
+- Node Base Files | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/ | Reference index for core node description files.
+- Declarative Style Parameters | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/declarative-style-parameters/ | Parameter reference for declarative node definitions.
+- Programmatic Execute Method | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/programmatic-style-execute-method/ | Reference for implementing the execute method in programmatic nodes.
+- Programmatic Style Parameters | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/programmatic-style-parameters/ | Parameter and description reference for programmatic nodes.
+- Standard Parameters | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/standard-parameters/ | Shared parameter definitions commonly reused across nodes.
+- Node Base File Structure | https://docs.n8n.io/integrations/creating-nodes/build/reference/node-base-files/structure/ | Detailed structure reference for node base files.
+
+## Creating Nodes / Test
+
+- Test Nodes | https://docs.n8n.io/integrations/creating-nodes/test/ | Testing index for local validation and development workflows.
+- Node Linter | https://docs.n8n.io/integrations/creating-nodes/test/node-linter/ | Official linting guidance for n8n node packages.
+- Run Node Locally | https://docs.n8n.io/integrations/creating-nodes/test/run-node-locally/ | Instructions for loading and exercising a local node package in n8n.
+- Troubleshooting Node Development | https://docs.n8n.io/integrations/creating-nodes/test/troubleshooting-node-development/ | Debugging guide for common local development problems.
+
+## Creating Nodes / Deploy
+
+- Deploy Nodes | https://docs.n8n.io/integrations/creating-nodes/deploy/ | Deployment index for private and community node publishing.
+- Install Private Nodes | https://docs.n8n.io/integrations/creating-nodes/deploy/install-private-nodes/ | Official guide for using unpublished or private node packages.
+- Submit Community Nodes | https://docs.n8n.io/integrations/creating-nodes/deploy/submit-community-nodes/ | Submission workflow for publishing nodes into the community ecosystem.
+
+## Community Nodes / Build & Install & Usage & Risks
+
+- Community Nodes Blocklist | https://docs.n8n.io/integrations/community-nodes/blocklist/ | Official list of blocked community nodes and related policy.
+- Build Community Nodes | https://docs.n8n.io/integrations/community-nodes/build-community-nodes/ | Requirements for packaging, publishing, and verifying community nodes.
+- Community Node Risks | https://docs.n8n.io/integrations/community-nodes/risks/ | Security and operational caveats for community node usage.
+- Community Node Troubleshooting | https://docs.n8n.io/integrations/community-nodes/troubleshooting/ | Troubleshooting guide for installation and runtime issues with community nodes.
+- Community Node Usage | https://docs.n8n.io/integrations/community-nodes/usage/ | Official usage guidance for running community nodes in n8n.
+- Community Node Installation | https://docs.n8n.io/integrations/community-nodes/installation/ | Installation overview for community node packages.
+- GUI Installation | https://docs.n8n.io/integrations/community-nodes/installation/gui-install/ | Install community nodes through the n8n UI.
+- Manual Installation | https://docs.n8n.io/integrations/community-nodes/installation/manual-install/ | Install community nodes manually from packages or local paths.
+- Verified Installation | https://docs.n8n.io/integrations/community-nodes/installation/verified-install/ | Install verified community nodes with the verified distribution path.
+
+## Official GitHub Resources
+
+- n8n-nodes-starter | https://github.com/n8n-io/n8n-nodes-starter | Official starter repository for community node package structure and workflows.
+- @n8n/node-cli Source | https://github.com/n8n-io/n8n/tree/master/packages/%40n8n/node-cli | Official source for the node CLI used to scaffold, build, lint, and release community nodes.
+- Built-in Nodes Source | https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/nodes | Canonical examples of production node implementations maintained by n8n.
+- Built-in Credentials Source | https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/credentials | Canonical examples of credential definitions maintained by n8n.
